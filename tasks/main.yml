@@ -1,0 +1,17 @@
+---
+# tasks file for webserver
+- name: INstall Apache
+  package:
+        name: "{{NAME}}"
+        state: present
+  notify: Restart
+
+- name: copy file  
+  copy:
+    src : abc
+    dest: /tmp
+
+- name: copy jinja
+  template:
+        src: test.j2
+        dest: /tmp/test.conf

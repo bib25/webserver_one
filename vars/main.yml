@@ -1,0 +1,4 @@
+---
+# vars file for webserver
+NAME: httpd
+PORT: 8080

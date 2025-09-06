@@ -1,0 +1,6 @@
+---
+# handlers file for webserver
+- name: Restart
+  service:
+      name: "{{NAME}}"
+      state: restarted
